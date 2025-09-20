@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wisconsin State Patrol</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #121212;
+    color: #f0f0f0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  header {
+    background-color: #ff4b5c;
+    padding: 20px;
+    text-align: center;
+    animation: slideDown 1s ease;
+  }
+  header h1 { margin: 0; font-size: 2em; }
+  nav {
+    background-color: #1f1f1f;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+  }
+  nav a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+  nav a:hover { color: #ff4b5c; }
+  section {
+    display: none;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  section.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+  }
+  h2 { color: #ff4b5c; margin-bottom: 20px; }
+  p, li { font-size: 1.1em; line-height: 1.6em; }
+  ul { padding-left: 20px; margin-bottom: 20px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    animation: fadeIn 1s ease;
+  }
+  th, td { border: 1px solid #444; padding: 10px; text-align: center; }
+  th { background-color: #ff4b5c; color: white; }
+  tr:nth-child(even) { background-color: #1f1f1f; }
+  tr.category { color: white; font-weight: bold; text-align: left; background-color: #ff4b5c; }
+  tr:hover { background-color: #333; transition: background-color 0.3s; }
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f1f1f;
+    margin-top: 40px;
+    color: #aaa;
+    animation: slideUp 1s ease;
+  }
+  a { color: #ff4b5c; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Animations */
+  @keyframes slideDown {
+    0% { transform: translateY(-50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes slideUp {
+    0% { transform: translateY(50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Wisconsin State Patrol</h1>
+</header>
+
+<nav>
+  <a onclick="showSection('home')">Homepage</a>
+  <a onclick="showSection('database')">Database</a>
+  <a onclick="showSection('join')">Join WSP</a>
+</nav>
+
+<!-- Homepage -->
+<section id="home" class="active">
+  <h2>Welcome to the Wisconsin State Patrol</h2>
+  <p>
+    Wisconsin State Patrol is a Law Enforcement Agency within the Greenville Roleplay Committee. 
+    We are responsible for ensuring the safety and security of Greenville through professional law enforcement practices, community support, and dedicated service. 
+    Our members uphold the highest standards of integrity, discipline, and commitment while maintaining order and protecting citizens within Greenville.
+  </p>
+</section>
+
+<!-- Database -->
+<section id="database">
+  <h2>Department Database</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Rank</th>
+        <th>Callsign</th>
+        <th>Activity</th>
+        <th>Division</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Command Post -->
+      <tr class="category"><td colspan="6">Command Post</td></tr>
+      <tr><td>1</td><td>J. Sorhex</td><td>Superintendent</td><td>SP-001</td><td>Active</td><td>Command</td></tr>
+
+      <!-- Supervising Team -->
+      <tr class="category"><td colspan="6">Supervising Team</td></tr>
+      <tr><td>2</td><td>T. Elton</td><td>Sergeant</td><td>SE-103</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>3</td><td>Slash</td><td>Officer</td><td>L-2</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>4</td><td>R. Watermelons</td><td>Officer</td><td>SE-67</td><td>Active</td><td>Field Training Office</td></tr>
+      <tr><td>5</td><td>Igannyo</td><td>Officer</td><td>C-121</td><td>Active</td><td>Field Training Office</td></tr>
+
+      <!-- Troopers / Cadets -->
+      <tr class="category"><td colspan="6">Troopers</td></tr>
+      <tr><td>6</td><td>R. Blackgates</td><td>Corporal</td><td>C-34</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>7</td><td>ilikeeggs1023</td><td>Trooper</td><td>T-6783</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>8</td><td>BigBadWolves678</td><td>Trooper</td><td>T-15</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>9</td><td>B. Hora</td><td>Trooper</td><td>CA-4592</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>10</td><td>kennethc3969</td><td>Trooper</td><td>C-44</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>11</td><td>jubz</td><td>Cadet</td><td>C-42</td><td>Active</td><td>WSP</td></tr>
+      <tr><td>12</td><td>ReeRaw_10</td><td>Cadet</td><td>C-178</td><td>Active</td><td>WSP</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Join Section -->
+<section id="join">
+  <h2>Join Wisconsin State Patrol</h2>
+  <p>
+    Interested in joining the Wisconsin State Patrol (WSP)? Our team is always looking for dedicated, professional, and hardworking individuals ready to serve and protect Greenville. 
+  </p>
+  <p>Join our Discord servers to start your journey:</p>
+  <ul>
+    <li>Main Server: <a href="https://discord.gg/vrB3kGUs" target="_blank">https://discord.gg/vrB3kGUs</a></li>
+    <li>Public Services Server: <a href="https://discord.gg/3C2RvFWmnX" target="_blank">https://discord.gg/3C2RvFWmnX</a></li>
+  </ul>
+  <p>
+    Once in the servers, you can either submit an <strong>application</strong> to join the Wisconsin State Patrol or use the <strong>FastPass</strong> system to quickly become part of WSP.
+  </p>
+</section>
+
+<footer>
+  &copy; 2025 Wisconsin State Patrol. All rights reserved.
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(sectionId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
